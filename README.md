@@ -11,6 +11,10 @@ ShopEase is a responsive storefront for everyday essentials. Browse or search th
 | Database | MongoDB, with separate collections for products, users, and orders |
 | Build tools | npm and Maven |
 
+## Screenshot
+
+   ![Commonroom](image/Frd.png)
+
 ## Folder structure
 
 ```text
