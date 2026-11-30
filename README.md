@@ -13,7 +13,7 @@ ShopEase is a responsive storefront for everyday essentials. Browse or search th
 
 ## Screenshot
 
-   ![Commonroom](image/Frd.png)
+   ![ShopEase screenshot](image/Frd.png)
 
 ## Folder structure
 
